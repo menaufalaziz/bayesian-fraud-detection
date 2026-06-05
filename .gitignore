@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Data (dataset terlalu besar untuk GitHub)
+data/*.csv
+data/*.zip
+*.pkl
+
+# Database lokal
+*.db
+*.sqlite
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
